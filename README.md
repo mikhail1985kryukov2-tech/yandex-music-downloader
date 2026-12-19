@@ -2,6 +2,8 @@
 
 **Версия 1.1.0 · Windows x64 · Rust**
 
+[Скачать для Windows x64](https://github.com/mikhail1985kryukov2-tech/yandex-music-downloader/releases/latest) · [Code signing policy](#code-signing-policy) · [Конфиденциальность](PRIVACY.md) · [Лицензия MIT](LICENSE)
+
 Приложение с русским интерфейсом для сохранения музыки из личной коллекции Яндекс Музыки в MP3. Можно скачать весь плейлист «Мне нравится», выбрать несколько треков или вставить ссылку. Программа записывает в файл название, исполнителя, альбом и обложку.
 
 | Возможность | Как работает |
@@ -68,3 +70,15 @@ cargo test --locked
 Локальные тесты используют синтетические аудиоданные и HTTP-сервер на `127.0.0.1`. Команда `cargo test --locked -- --include-ignored` дополнительно проверяет публичный API, загрузку обложки и получение временного кода устройства без входа в аккаунт.
 
 [Вход по коду устройства](https://www.yandex.ru/dev/id/doc/ru/codes/screen-code-oauth) · [Офлайн-режим Яндекс Музыки](https://yandex.ru/support/music/ru/listening-and-settings/app-settings)
+
+## Code signing policy
+
+Версия **1.1.0** выпущена без цифровой подписи. На странице релиза доступна контрольная сумма SHA-256. Для следующих выпусков подготовлена [сборка в GitHub Actions](https://github.com/mikhail1985kryukov2-tech/yandex-music-downloader/actions/workflows/windows.yml). Подпись через SignPath станет доступна только после одобрения проекта фондом.
+
+Для выпусков, подписанных в рамках программы фонда, действует следующее указание издателя.
+
+> Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+Владелец [@mikhail1985kryukov2-tech](https://github.com/mikhail1985kryukov2-tech) отвечает за изменения кода (committer), проверку сторонних изменений (reviewer) и ручное подтверждение каждой заявки на подпись (approver). Сборка для подписания выполняется из исходного кода проекта на сервере GitHub. Перед публикацией проверяются версия, действительность подписи, издатель и отметка времени.
+
+[Privacy policy / Конфиденциальность](PRIVACY.md) · [Порядок выпуска](.github/SIGNING.md)

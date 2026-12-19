@@ -3,6 +3,8 @@ name = "yandex-music-downloader"
 version = "1.1.0"
 edition = "2024"
 publish = false
+license = "MIT"
+repository = "https://github.com/mikhail1985kryukov2-tech/yandex-music-downloader"
 description = "Загрузка треков и плейлистов из Яндекс Музыки в MP3 с обложками"
 
 [dependencies]
