@@ -1,0 +1,14 @@
+/target/
+/.env
+/.env.*
+/.idea/
+/.vscode/
+**/settings.json
+*.exe
+*.pdb
+*.mp3
+*.part
+*.log
+*.zip
+Thumbs.db
+Desktop.ini
